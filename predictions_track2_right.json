@@ -1,0 +1,236 @@
+[
+  {
+    "patient_id": 4,
+    "label_side": "right",
+    "pred_idx": 0,
+    "pred_class": "WNL",
+    "final_probs": {
+      "WNL": 0.2728,
+      "type1": 0.2177,
+      "type2": 0.2148,
+      "type3": 0.1898,
+      "type4": 0.1048
+    },
+    "per_view_probs": {
+      "left": {
+        "WNL": 0.2728,
+        "type1": 0.2177,
+        "type2": 0.2148,
+        "type3": 0.1898,
+        "type4": 0.1048
+      }
+    },
+    "per_view_pred": {
+      "left": "WNL"
+    },
+    "n_views": 1
+  },
+  {
+    "patient_id": 6,
+    "label_side": "right",
+    "pred_idx": 2,
+    "pred_class": "type2",
+    "final_probs": {
+      "WNL": 0.2269,
+      "type1": 0.2269,
+      "type2": 0.2303,
+      "type3": 0.2001,
+      "type4": 0.1157
+    },
+    "per_view_probs": {
+      "left": {
+        "WNL": 0.2269,
+        "type1": 0.2269,
+        "type2": 0.2303,
+        "type3": 0.2001,
+        "type4": 0.1157
+      }
+    },
+    "per_view_pred": {
+      "left": "type2"
+    },
+    "n_views": 1
+  },
+  {
+    "patient_id": 7,
+    "label_side": "right",
+    "pred_idx": 0,
+    "pred_class": "WNL",
+    "final_probs": {
+      "WNL": 0.2927,
+      "type1": 0.2137,
+      "type2": 0.213,
+      "type3": 0.1839,
+      "type4": 0.0967
+    },
+    "per_view_probs": {
+      "left": {
+        "WNL": 0.2927,
+        "type1": 0.2137,
+        "type2": 0.213,
+        "type3": 0.1839,
+        "type4": 0.0967
+      }
+    },
+    "per_view_pred": {
+      "left": "WNL"
+    },
+    "n_views": 1
+  },
+  {
+    "patient_id": 13,
+    "label_side": "right",
+    "pred_idx": 0,
+    "pred_class": "WNL",
+    "final_probs": {
+      "WNL": 0.269,
+      "type1": 0.2198,
+      "type2": 0.2171,
+      "type3": 0.1897,
+      "type4": 0.1043
+    },
+    "per_view_probs": {
+      "left": {
+        "WNL": 0.269,
+        "type1": 0.2198,
+        "type2": 0.2171,
+        "type3": 0.1897,
+        "type4": 0.1043
+      }
+    },
+    "per_view_pred": {
+      "left": "WNL"
+    },
+    "n_views": 1
+  },
+  {
+    "patient_id": 26,
+    "label_side": "right",
+    "pred_idx": 0,
+    "pred_class": "WNL",
+    "final_probs": {
+      "WNL": 0.3216,
+      "type1": 0.2073,
+      "type2": 0.2081,
+      "type3": 0.1753,
+      "type4": 0.0878
+    },
+    "per_view_probs": {
+      "left": {
+        "WNL": 0.3216,
+        "type1": 0.2073,
+        "type2": 0.2081,
+        "type3": 0.1753,
+        "type4": 0.0878
+      }
+    },
+    "per_view_pred": {
+      "left": "WNL"
+    },
+    "n_views": 1
+  },
+  {
+    "patient_id": 35,
+    "label_side": "right",
+    "pred_idx": 0,
+    "pred_class": "WNL",
+    "final_probs": {
+      "WNL": 0.274,
+      "type1": 0.214,
+      "type2": 0.2212,
+      "type3": 0.1885,
+      "type4": 0.1023
+    },
+    "per_view_probs": {
+      "left": {
+        "WNL": 0.274,
+        "type1": 0.214,
+        "type2": 0.2212,
+        "type3": 0.1885,
+        "type4": 0.1023
+      }
+    },
+    "per_view_pred": {
+      "left": "WNL"
+    },
+    "n_views": 1
+  },
+  {
+    "patient_id": 39,
+    "label_side": "right",
+    "pred_idx": 0,
+    "pred_class": "WNL",
+    "final_probs": {
+      "WNL": 0.2919,
+      "type1": 0.2135,
+      "type2": 0.2151,
+      "type3": 0.1843,
+      "type4": 0.0952
+    },
+    "per_view_probs": {
+      "left": {
+        "WNL": 0.2919,
+        "type1": 0.2135,
+        "type2": 0.2151,
+        "type3": 0.1843,
+        "type4": 0.0952
+      }
+    },
+    "per_view_pred": {
+      "left": "WNL"
+    },
+    "n_views": 1
+  },
+  {
+    "patient_id": 42,
+    "label_side": "right",
+    "pred_idx": 0,
+    "pred_class": "WNL",
+    "final_probs": {
+      "WNL": 0.3373,
+      "type1": 0.2032,
+      "type2": 0.203,
+      "type3": 0.1706,
+      "type4": 0.0859
+    },
+    "per_view_probs": {
+      "left": {
+        "WNL": 0.3373,
+        "type1": 0.2032,
+        "type2": 0.203,
+        "type3": 0.1706,
+        "type4": 0.0859
+      }
+    },
+    "per_view_pred": {
+      "left": "WNL"
+    },
+    "n_views": 1
+  },
+  {
+    "patient_id": 50,
+    "label_side": "right",
+    "pred_idx": 0,
+    "pred_class": "WNL",
+    "final_probs": {
+      "WNL": 0.311,
+      "type1": 0.2082,
+      "type2": 0.2094,
+      "type3": 0.1789,
+      "type4": 0.0925
+    },
+    "per_view_probs": {
+      "left": {
+        "WNL": 0.311,
+        "type1": 0.2082,
+        "type2": 0.2094,
+        "type3": 0.1789,
+        "type4": 0.0925
+      }
+    },
+    "per_view_pred": {
+      "left": "WNL"
+    },
+    "n_views": 1
+  }
+]

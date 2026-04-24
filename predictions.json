@@ -1,0 +1,322 @@
+[
+  {
+    "patient_id": 4,
+    "item": 3,
+    "pred": 1,
+    "final_prob": 0.6311,
+    "per_view_prob": {
+      "left": 0.7482,
+      "right": 0.5139,
+      "forward": 0.6437,
+      "backward": 0.7127
+    },
+    "per_view_bin": {
+      "left": 1,
+      "right": 1,
+      "forward": 1,
+      "backward": 1
+    },
+    "total_weight": 2.0,
+    "n_views": 2
+  },
+  {
+    "patient_id": 5,
+    "item": 3,
+    "pred": 1,
+    "final_prob": 0.5446,
+    "per_view_prob": {
+      "left": 0.7172,
+      "right": 0.372,
+      "forward": 0.6505,
+      "backward": 0.7217
+    },
+    "per_view_bin": {
+      "left": 1,
+      "right": 0,
+      "forward": 1,
+      "backward": 1
+    },
+    "total_weight": 2.0,
+    "n_views": 2
+  },
+  {
+    "patient_id": 18,
+    "item": 3,
+    "pred": 0,
+    "final_prob": 0.3948,
+    "per_view_prob": {
+      "left": 0.5751,
+      "right": 0.2144,
+      "forward": 0.6118,
+      "backward": 0.7116
+    },
+    "per_view_bin": {
+      "left": 1,
+      "right": 0,
+      "forward": 1,
+      "backward": 1
+    },
+    "total_weight": 2.0,
+    "n_views": 2
+  },
+  {
+    "patient_id": 26,
+    "item": 3,
+    "pred": 0,
+    "final_prob": 0.2717,
+    "per_view_prob": {
+      "left": 0.3068,
+      "right": 0.2365,
+      "forward": 0.5707,
+      "backward": 0.6736
+    },
+    "per_view_bin": {
+      "left": 0,
+      "right": 0,
+      "forward": 1,
+      "backward": 1
+    },
+    "total_weight": 2.0,
+    "n_views": 2
+  },
+  {
+    "patient_id": 28,
+    "item": 3,
+    "pred": 0,
+    "final_prob": 0.2861,
+    "per_view_prob": {
+      "left": 0.4579,
+      "right": 0.1142,
+      "forward": 0.4953,
+      "backward": 0.6499
+    },
+    "per_view_bin": {
+      "left": 0,
+      "right": 0,
+      "forward": 0,
+      "backward": 1
+    },
+    "total_weight": 2.0,
+    "n_views": 2
+  },
+  {
+    "patient_id": 40,
+    "item": 3,
+    "pred": 1,
+    "final_prob": 0.87,
+    "per_view_prob": {
+      "left": 0.8244,
+      "right": 0.9156,
+      "forward": 0.71,
+      "backward": 0.7583
+    },
+    "per_view_bin": {
+      "left": 1,
+      "right": 1,
+      "forward": 1,
+      "backward": 1
+    },
+    "total_weight": 2.0,
+    "n_views": 2
+  },
+  {
+    "patient_id": 42,
+    "item": 3,
+    "pred": 0,
+    "final_prob": 0.334,
+    "per_view_prob": {
+      "left": 0.452,
+      "right": 0.216,
+      "forward": 0.5855,
+      "backward": 0.694
+    },
+    "per_view_bin": {
+      "left": 0,
+      "right": 0,
+      "forward": 1,
+      "backward": 1
+    },
+    "total_weight": 2.0,
+    "n_views": 2
+  },
+  {
+    "patient_id": 43,
+    "item": 3,
+    "pred": 0,
+    "final_prob": 0.4639,
+    "per_view_prob": {
+      "left": 0.7398,
+      "right": 0.188,
+      "forward": 0.6433,
+      "backward": 0.7271
+    },
+    "per_view_bin": {
+      "left": 1,
+      "right": 0,
+      "forward": 1,
+      "backward": 1
+    },
+    "total_weight": 2.0,
+    "n_views": 2
+  },
+  {
+    "patient_id": 47,
+    "item": 3,
+    "pred": 1,
+    "final_prob": 0.5689,
+    "per_view_prob": {
+      "left": 0.7708,
+      "right": 0.3671,
+      "forward": 0.6743,
+      "backward": 0.7611
+    },
+    "per_view_bin": {
+      "left": 1,
+      "right": 0,
+      "forward": 1,
+      "backward": 1
+    },
+    "total_weight": 2.0,
+    "n_views": 2
+  },
+  {
+    "patient_id": 48,
+    "item": 3,
+    "pred": 0,
+    "final_prob": 0.3526,
+    "per_view_prob": {
+      "left": 0.664,
+      "right": 0.0412,
+      "forward": 0.5218,
+      "backward": 0.6771
+    },
+    "per_view_bin": {
+      "left": 1,
+      "right": 0,
+      "forward": 1,
+      "backward": 1
+    },
+    "total_weight": 2.0,
+    "n_views": 2
+  },
+  {
+    "patient_id": 53,
+    "item": 3,
+    "pred": 1,
+    "final_prob": 0.8084,
+    "per_view_prob": {
+      "left": 0.7821,
+      "right": 0.8346,
+      "forward": 0.5811,
+      "backward": 0.7102
+    },
+    "per_view_bin": {
+      "left": 1,
+      "right": 1,
+      "forward": 1,
+      "backward": 1
+    },
+    "total_weight": 2.0,
+    "n_views": 2
+  },
+  {
+    "patient_id": 54,
+    "item": 3,
+    "pred": 1,
+    "final_prob": 0.5402,
+    "per_view_prob": {
+      "left": 0.5196,
+      "right": 0.5609,
+      "forward": 0.5678,
+      "backward": 0.6582
+    },
+    "per_view_bin": {
+      "left": 1,
+      "right": 1,
+      "forward": 1,
+      "backward": 1
+    },
+    "total_weight": 2.0,
+    "n_views": 2
+  },
+  {
+    "patient_id": 72,
+    "item": 3,
+    "pred": 0,
+    "final_prob": 0.4678,
+    "per_view_prob": {
+      "left": 0.7143,
+      "right": 0.2214,
+      "forward": 0.6278,
+      "backward": 0.7225
+    },
+    "per_view_bin": {
+      "left": 1,
+      "right": 0,
+      "forward": 1,
+      "backward": 1
+    },
+    "total_weight": 2.0,
+    "n_views": 2
+  },
+  {
+    "patient_id": 78,
+    "item": 3,
+    "pred": 0,
+    "final_prob": 0.3459,
+    "per_view_prob": {
+      "left": 0.5509,
+      "right": 0.1409,
+      "forward": 0.5677,
+      "backward": 0.6781
+    },
+    "per_view_bin": {
+      "left": 1,
+      "right": 0,
+      "forward": 1,
+      "backward": 1
+    },
+    "total_weight": 2.0,
+    "n_views": 2
+  },
+  {
+    "patient_id": 83,
+    "item": 3,
+    "pred": 0,
+    "final_prob": 0.4702,
+    "per_view_prob": {
+      "left": 0.6994,
+      "right": 0.2409,
+      "forward": 0.6155,
+      "backward": 0.7129
+    },
+    "per_view_bin": {
+      "left": 1,
+      "right": 0,
+      "forward": 1,
+      "backward": 1
+    },
+    "total_weight": 2.0,
+    "n_views": 2
+  },
+  {
+    "patient_id": 85,
+    "item": 3,
+    "pred": 1,
+    "final_prob": 0.8683,
+    "per_view_prob": {
+      "left": 0.8742,
+      "right": 0.8625,
+      "forward": 0.7052,
+      "backward": 0.764
+    },
+    "per_view_bin": {
+      "left": 1,
+      "right": 1,
+      "forward": 1,
+      "backward": 1
+    },
+    "total_weight": 2.0,
+    "n_views": 2
+  }
+]
